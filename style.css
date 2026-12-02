@@ -1,141 +1,395 @@
-/**
- * Typography & Text styles
- */
 
-/* html is set to 62.5% so that all the REM measurements are based on 10px sizing. So basically 1.5rem = 15px */
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
 html {
-  font-size: 62.5%;
-}
-body {
-  font-size: 1.5em; /* currently ems cause chrome bug misinterpreting rems on body element */
-  line-height: 1.6;
-  font-weight: 400;
-  font-family: "Roboto", "HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  color: #FFFFFF;
+    scroll-behavior: smooth;
+    scroll-padding-top: 35px;
 }
 
-/**
- * Links
- */
+body {
+    margin: 0;
+    background-color: #f7f8fa;
+    color: #303744;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
 a {
-  font-weight: normal;
-  text-decoration: none; 
-  color:#EF6D3D;
-}
-a:focus {
-  outline: thin dotted;
+    color: #345d85;
+    text-decoration: none;
+    transition: color 0.2s ease;
 }
 
-small {
-  font-size: 75%;
-}
-
-/**
- * Headings
- */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  line-height: 1;
-  text-rendering: optimizeLegibility; /*  voodoo to enable ligatures and kerning | https://developer.mozilla.org/en-US/docs/CSS/text-rendering */
-  margin-top: 0;
-  margin-bottom: 2rem;
-  font-weight: 300;
-}
-h1 { font-size: 3.6rem; line-height: 1.25; letter-spacing: -.1rem; }
-h2 { font-size: 3.0rem; line-height: 1.3;  letter-spacing: -.1rem; }
-h3 { font-size: 2.4rem; line-height: 1.35; letter-spacing: -.08rem; }
-h4 { font-size: 1.8rem; line-height: 1.5;  letter-spacing: -.05rem; }
-h5 { font-size: 1.5rem; line-height: 1.6;  letter-spacing: 0; }
-h6 { font-size: 1.4rem; line-height: 1.6;  letter-spacing: 0; }
-
-/**
- * Paragraphs
- */
-p {
-  margin: 0 auto 1.5em auto; /* bottom margin for paragraphs */
-}
-p + p {
-
-}
-
-/**
- * Quotes & Blockquotes
- */
-q {
-  quotes: '\FFFFFF' '\FFFFFF';
-}
-q:before {
-  content: open-quote;
-}
-q:after {
-  content: close-quote;
-}
-
-blockquote {
-  /*background-color: #F8F8F8;*/
-  border-left: 2px solid #FFFFFF;
-  margin: 1.6em 10%;
-  padding: .75em 1em;
-  font-size:1.8rem;
-}
-blockquote p:last-child {
-  margin-bottom: 0;  
-}
-
-/**
- * Layout styles
- */
-
-/* Full size background image */
-html, #container, .inner { background-color:transparent;}
-html {
-  background:url(plain.jpg) center center no-repeat fixed;
-  background-size:cover;
-}
-body {
-  max-width:1600px;
-  margin:32px auto;
-}
-header, #content, footer { 
-  background: rgba(255,255,255,.8); 
-  padding:20px;
-  color:#000000; 
-}
-
-/* Menu Links */
-ul.main-menu {
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: left;
-  list-style: none;
-}
-ul.main-menu li a {
-  margin-right:20px;
-  font-size:2.0rem;
-  border-bottom: solid transparent 3px;
-  color:#cfd2da;
-}
-ul.main-menu li a:hover {
-  color:#000000;
-}
-ul.main-menu li a.active {
-  color:#000000;
-  border-bottom-color:#EF6D3D;
-}
-
-/* Utility classes */
-.hide {
-  display:none;
-}
-.show {
-  display:block;
+a:hover {
+    color: #173b5e;
 }
 
 
+/* ========================================
+   MAIN PAGE LAYOUT
+======================================== */
 
+.page-container {
+    display: grid;
+    grid-template-columns: 290px minmax(0, 1fr);
+    max-width: 1200px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background-color: #ffffff;
+}
+
+
+/* ========================================
+   LEFT SIDEBAR
+======================================== */
+
+.sidebar {
+    background-color: #f2f4f7;
+    padding: 55px 30px;
+    text-align: center;
+    border-right: 1px solid #e5e8ec;
+}
+
+.profile-image {
+    width: 165px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 4px solid white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.sidebar h1 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 8px 0;
+    color: #24364b;
+}
+
+.position {
+    color: #65758a;
+    font-size: 14px;
+    margin: 5px 0 15px;
+}
+
+.affiliation {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #596575;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background-color: #dfe3e8;
+    margin: 25px 0;
+}
+
+.sidebar-heading {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #758397;
+    margin-bottom: 12px;
+}
+
+.research-tags {
+    font-size: 13px;
+    line-height: 2;
+    color: #475467;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 15px;
+}
+
+.social-links a {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.email-link {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.main-content {
+    padding: 35px 65px 30px;
+    min-width: 0;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.top-nav {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf0f3;
+    margin-bottom: 40px;
+}
+
+.top-nav a {
+    font-size: 13px;
+    font-weight: 500;
+    color: #65758a;
+}
+
+.top-nav a:hover {
+    color: #345d85;
+}
+
+
+/* ========================================
+   CONTENT SECTIONS
+======================================== */
+
+.content-section {
+    margin-bottom: 65px;
+    scroll-margin-top: 25px;
+}
+
+.section-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #6485a7;
+    margin-bottom: 5px;
+}
+
+.content-section h2 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 29px;
+    font-weight: 600;
+    color: #26384d;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.content-section p {
+    margin-top: 0;
+    margin-bottom: 17px;
+}
+
+
+/* ========================================
+   RESEARCH
+======================================== */
+
+.research-list {
+    padding-left: 22px;
+}
+
+.research-list li {
+    margin-bottom: 15px;
+    padding-left: 5px;
+}
+
+.research-list strong {
+    color: #344e69;
+}
+
+
+/* ========================================
+   PUBLICATIONS
+======================================== */
+
+.publication {
+    padding: 20px 0;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.publication:first-of-type {
+    padding-top: 5px;
+}
+
+.publication-title {
+    font-family: 'Source Serif 4', serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 8px !important;
+}
+
+.publication-title a {
+    color: #304d6b;
+}
+
+.publication-title a:hover {
+    color: #6485a7;
+}
+
+.authors {
+    font-size: 13px;
+    color: #596575;
+    margin-bottom: 3px !important;
+}
+
+.venue {
+    font-size: 13px;
+    font-style: italic;
+    color: #7a8491;
+    margin-bottom: 7px !important;
+}
+
+.paper-link {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   TEACHING
+======================================== */
+
+.teaching-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.teaching-item h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #344e69;
+    margin: 0 0 5px;
+}
+
+.teaching-item p {
+    font-size: 13px;
+    color: #7a8491;
+    margin: 0;
+}
+
+
+/* ========================================
+   CONTACT
+======================================== */
+
+.contact-section {
+    padding-bottom: 20px;
+}
+
+.contact-button {
+    display: inline-block;
+    background-color: #345d85;
+    color: white;
+    padding: 9px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.contact-button:hover {
+    background-color: #243f5b;
+    color: white;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    border-top: 1px solid #edf0f3;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #929ba7;
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media screen and (max-width: 850px) {
+
+    .page-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid #e5e8ec;
+        padding: 35px 25px;
+    }
+
+    .main-content {
+        padding: 30px 35px;
+    }
+
+    .top-nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .content-section {
+        margin-bottom: 45px;
+    }
+}
+
+
+@media screen and (max-width: 500px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .sidebar {
+        padding: 30px 20px;
+    }
+
+    .profile-image {
+        width: 135px;
+        height: 135px;
+    }
+
+    .sidebar h1 {
+        font-size: 24px;
+    }
+
+    .main-content {
+        padding: 25px 22px;
+    }
+
+    .top-nav {
+        gap: 10px 16px;
+    }
+
+    .top-nav a {
+        font-size: 12px;
+    }
+
+    .content-section h2 {
+        font-size: 25px;
+    }
+
+    .publication-title {
+        font-size: 17px;
+    }
+}
