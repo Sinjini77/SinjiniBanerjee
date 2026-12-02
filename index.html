@@ -1,7 +1,6 @@
-
 <!doctype html>
 <html>
-<head>
+  <head>
     <!-- Page setup -->
     <meta charset="utf-8">
     <title>Sinjini Banerjee</title>
@@ -9,131 +8,122 @@
     <meta name="author" content="Information about the author here">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes"/>
     <link rel="icon" type="image/png" href="favicon.png">
-
+  
     <!-- Stylesheets -->
+    <!-- Reset default styles and add support for google fonts -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet" type="text/css" />
     <link href="http://fonts.googleapis.com/css?family=Roboto" rel="stylesheet" type="text/css" />
-
+   
     <!-- Custom styles -->
     <link href="style.css" rel="stylesheet" type="text/css" />
 
     <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"
-        integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo="
-        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>    
 
+    <!-- Want to add Bootstrap? -->
+    <!-- Visit: https://getbootstrap.com/docs/4.3/getting-started/introduction/ -->
+<!--     <meta name="viewport" content="width=device-width, initial-scale=1"> -->
     <style>
-        * {
-            box-sizing: border-box;
-        }
+    * {
+      box-sizing: border-box;
+    }
+    
+    /* Create two equal columns that floats next to each other */
+.column {
+      float: left;
+      width: 50%;
+      padding: 15px;
+/*       height: 300px; /* Should be removed. Only for demonstration */ */
+    
+  } 
 
-        /* Create two equal columns */
-        .column {
-            float: left;
-            width: 50%;
-            padding: 15px;
-        }
-
-        @media screen and (max-width: 600px) {
-            .column {
-                width: 100%;
-            }
-        }
+  @media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+  }
+}
     </style>
-</head>
-
-<body>
-
-    <!-- LEFT COLUMN: Picture, Links, Teaching, Contact -->
+    
+  </head>
+  
+  <body>
     <div class="column" style="background-color:white; text-align:center;">
-
         <header id="header">
-            <img src="image.jpg">
-
-            <ul class="main-menu">
-            </ul>
+          <img src="image.jpg">
+          <!-- <h1 style="text-align:center;">Sinjini Banerjee</h1> -->
+          
+          <!-- Menu link fragment #id should match a div id. Example: <a href="#home"> links to <div id="home"></div>  -->
+          <ul class="main-menu">
+    <!--         <li><a href="#home">home</a></li> -->
+<!--             <li><a href="#about">about</a></li> -->
+<!--             <li><a href="#contact">contact</a></li> -->
+          </ul>                 
         </header>
-
-        <div id="left-info" style="background-color:white; text-align:left; padding:20px;">
-
-            <h2>Links</h2>
-            <p>
-                <a href="https://sinjini77.github.io/SinjiniBanerjee/CV_SinjiniBanerjee.pdf" target="_blank">CV</a> |
-                <a href="https://www.linkedin.com/in/sinjinibanerjee/">LinkedIn</a> |
-                <a href="https://github.com/Sinjini77">Github</a> |
-                <a href="https://scholar.google.com/citations?user=mpogX70AAAAJ&hl=en">Google Scholar</a>
-            </p>
-
-            <h2>Teaching</h2>
-            <p>
-                Digital Logic Design (Fall 2020, Fall 2021)<br>
-                Introduction to Data Driven Design For Engineering: Matlab Programming (Fall 2024, Spring 2025, Fall 2025, Spring 2026)
-            </p>
-
-            <h2>Contact</h2>
-            <p>
-                Email: sb1977@rutgers.edu
-            </p>
-
-        </div>
-    </div>
-
-
-    <!-- RIGHT COLUMN: About and Papers -->
-    <div class="column" style="background-color:white;">
-
+      </div>
+      <div class="column" style="background-color:white;">
         <div id="container">
-            <div class="inner">
-                <div id="content">
+          <div class="inner">
+            <div id="content"> 
+              
+    <!--           <div id="home" class="content-region hide">
+    <!--             <h2>Home</h2> -->
+    <!--             <p> -->
+    <!--               Welcome to my personal website! -->
+    <!--               This is a simple website template published with Github Pages. <a href="https://github.com/cpl-makerlab/simple-website-template">Fork this repository</a> to create your own site! -->
+    <!--             </p> -->
+    <!--           </div> -->
+              
+              
+                <h2>Sinjini Banerjee</h2>
+                <p>
+                 I am a Ph.D. candidate at the <a href="https://www.ece.rutgers.edu/"> Department of Electrical and Computer Engineering</a> at <a href="https://www.rutgers.edu/"> Rutgers University</a>, working under the supervision of <a href="https://adsarwate.github.io/"> Prof. Anand D. Sarwate</a>.
+                 I am broadly interested in both theoretical and experimental research in the field of trustworthy and interpretable AI. My current research focus includes, but is not limited to, proving stability guarantees of DNN models, and designing audit tools for AI risk mitigation using concepts from high-dimensional probability, statistical analysis, and information theory.
+                 You can find more about my work <a href="https://sinjini77.github.io/SinjiniBanerjee/research_overview_slides.pdf"> here</a>.
+                </p>
+                <h2>Papers</h2>
+                <p>
+                 <ul>
+                    <li><a href="https://arxiv.org/pdf/2609.01397"> Banerjee, S., Marrinan, T., & Sarwate, A. D. Banerjee, S., Marrinan, T., & Sarwate, A. D. (2026). Measuring consistency via ensemble margin and local prediction variability: Auditing decision systems in the presence of predictive multiplicity. arXiv preprint arXiv:2609.01397.</a></li>
+                    <li><a href="https://ieeexplore.ieee.org/document/11053660"> S. Banerjee, T. Marrinan, R. Cannon, T. Chiang and A. D. Sarwate, "Measuring training variability from stochastic optimization using robust nonparametric testing," in IEEE Journal of Selected Topics in Signal Processing, doi: 10.1109/JSTSP.2025.3583140.</a></li>
+                    <li><a href="https://ieeexplore.ieee.org/document/8946742"> Slavakis, K., & Banerjee, S. (2019). Robust hierarchical-optimization RLS against sparse outliers. IEEE Signal Processing Letters, 27, 171-175.</a></li>
 
-                    <h2>Sinjini Banerjee</h2>
-
-                    <p>
-                        I am a Ph.D. candidate at the
-                        <a href="https://www.ece.rutgers.edu/">Department of Electrical and Computer Engineering</a>
-                        at
-                        <a href="https://www.rutgers.edu/">Rutgers University</a>,
-                        working under the supervision of
-                        <a href="https://adsarwate.github.io/">Prof. Anand D. Sarwate</a>.
-
-                        I am broadly interested in both theoretical and experimental research in the field of trustworthy and interpretable AI. My current research focus includes, but is not limited to, proving stability guarantees of DNN models, and designing audit tools for AI risk mitigation using concepts from high-dimensional probability, statistical analysis, and information theory.
-
-                        You can find more about my work
-                        <a href="https://sinjini77.github.io/SinjiniBanerjee/research_overview_slides.pdf">here</a>.
-                    </p>
-
-
-                    <h2>Papers</h2>
-
-                    <p>
-                        <ul>
-                            <li>
-                                <a href="https://arxiv.org/pdf/2609.01397">
-                                    Banerjee, S., Marrinan, T., & Sarwate, A. D. (2026). Measuring consistency via ensemble margin and local prediction variability: Auditing decision systems in the presence of predictive multiplicity. arXiv preprint arXiv:2609.01397.
-                                </a>
-                            </li>
-
-                            <li>
-                                <a href="https://ieeexplore.ieee.org/document/11053660">
-                                    S. Banerjee, T. Marrinan, R. Cannon, T. Chiang and A. D. Sarwate, "Measuring training variability from stochastic optimization using robust nonparametric testing," in IEEE Journal of Selected Topics in Signal Processing, doi: 10.1109/JSTSP.2025.3583140.
-                                </a>
-                            </li>
-
-                            <li>
-                                <a href="https://ieeexplore.ieee.org/document/8946742">
-                                    Slavakis, K., & Banerjee, S. (2019). Robust hierarchical-optimization RLS against sparse outliers. IEEE Signal Processing Letters, 27, 171-175.
-                                </a>
-                            </li>
-                        </ul>
-                    </p>
-
-                </div>
+                  </ul>
+                </p>
+                <h2>Links</h2>
+                <p>
+                  <a href="https://sinjini77.github.io/SinjiniBanerjee/CV_SinjiniBanerjee.pdf" target="_blank">CV</a> | 
+                  <a href="https://www.linkedin.com/in/sinjinibanerjee/">Linkedin</a> |
+                  <a href="https://github.com/Sinjini77">Github</a> |
+                  <a href="https://scholar.google.com/citations?user=mpogX70AAAAJ&hl=en">Google Scholar</a> 
+                  
+                </p>
+                <h2>Teaching</h2>
+                <p>
+                  Digital Logic Design (Fall 2020, Fall 2021)<br>
+                  Introduction to Data Driven Design For Engineering: Matlab Programming ( Fall 2024, Spring 2025, Fall 2025, Spring 2026) 
+                </p>
+                <h2>Contact</h2>
+                <p>
+                  Email: sb1977@rutgers.edu <br>
+                </p>
+              
+<!--               <div id="contact" class="content-region hide">
+                <h2>Contact</h2>
+                <p>
+                  Email: sb1977@rutgers.edu <br>
+                </p>
+              </div> -->
+              
             </div>
+          </div>
         </div>
     </div>
-
-    <!-- Load additional JS scripts here -->
-    <script type="text/javascript" src="script.js"></script>
-
-</body>
+    <!--     <footer>  
+          Footer region
+        </footer> -->
+        
+        <!-- Load additional JS scripts here -->
+        <script type="text/javascript" src="script.js"></script>
+    
+  </body>
 </html>
